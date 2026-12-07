@@ -605,3 +605,41 @@ footer span {
         font-size: 11px;
     }
 }
+
+
+
+/* OPTIONAL PERSONAL INFORMATION FIELDS */
+.optional-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 20px;
+}
+
+/* Responsive layout for mobile devices */
+@media (max-width: 650px) {
+    .optional-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Three-column layout for optional name fields */
+.name-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+/* Tablet layout */
+@media screen and (max-width: 768px) {
+    .name-fields-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile layout */
+@media screen and (max-width: 480px) {
+    .name-fields-grid {
+        grid-template-columns: 1fr;
+    }
+}
